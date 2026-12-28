@@ -257,8 +257,7 @@
       ></div>
 
       <div class="relative mx-auto max-w-3xl text-center">
-        <div class="field-kicker text-brass-bright">Est. 1950s · Preserving Public History</div>
-        <h2 class="mt-3 font-serif text-2xl font-bold tracking-tight text-parchment sm:text-3xl">
+        <h2 class="font-serif text-2xl font-bold tracking-tight text-parchment sm:text-3xl">
           Why LA Historical Markers exists
         </h2>
         <div class="plaque-rule mx-auto my-6 max-w-xs"></div>
