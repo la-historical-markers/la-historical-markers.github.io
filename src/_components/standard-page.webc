@@ -3,12 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title @text="title"></title>
+    <title @text="title || 'LA Historical Markers — Louisiana Field Guide'"></title>
+    <meta
+      name="description"
+      content="Explore Louisiana's historical markers and local heritage plaques. Browse the interactive map, save markers offline, and help document Louisiana history."
+    />
+    <meta name="theme-color" content="#432812" />
+    <meta property="og:title" content="LA Historical Markers — Louisiana Field Guide" />
+    <meta
+      property="og:description"
+      content="Discover and preserve Louisiana's historical markers with an interactive map, offline field guide, and community submissions."
+    />
+    <meta property="og:image" content="https://lahistoricalmarkers.com/img/icon.png" />
+    <meta property="og:type" content="website" />
+    <link webc:keep rel="icon" type="image/png" href="/img/favicon.png" />
+    <link webc:keep rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
     <link webc:keep href="/style.css" rel="stylesheet" />
   </head>
 
-  <body class="mx-4 my-4 sm:mx-8 bg-brown-light">
+  <body class="font-sans text-ink antialiased selection:bg-brass/30 selection:text-bronze-dark">
     <page-header></page-header>
-    <slot></slot>
+    <main>
+      <slot></slot>
+    </main>
+    <page-footer></page-footer>
   </body>
 </html>

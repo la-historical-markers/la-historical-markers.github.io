@@ -103,8 +103,9 @@ dist
 # TernJS port file
 .tern-port
 
-#dev 11ty output
+# 11ty build outputs
 /_site
+/site
 
 #OS
 .DS_Store

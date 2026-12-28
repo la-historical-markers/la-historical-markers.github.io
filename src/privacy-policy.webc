@@ -1,45 +1,87 @@
-<standard-page @title="LAHM: Privacy Policy">
-  <page-body>
-    <main-heading>Privacy Policy</main-heading>
-    <br />
-    <p>
-      LA Historical Markers (hereafter referred to as LAHM) does not collect any
-      information about you or your devices, does not associate any information
-      that is collected with any end user, and only requests access to those
-      device permissions which are strictly necessary for the app to function.
-      Where possible, LAHM offers users with options to contribute to the
-      crowd-sourcing of marker details without requiring potentially invasive
-      permissions such as fine location data or camera access.
-    </p>
-    <br />
-    <p>
-      The use of location data within LAHM is restricted to functionality
-      related to discovery and authorship of markers. Your location may be used
-      to search for nearby markers, calculate distances between markers, and to
-      pinpoint the location of a new marker that you are authoring. In cases
-      where location data is used for search or distance calculations, this data
-      <b class="font-bold">is not</b> associated with any device or user
-      information and <b class="font-bold">is not</b> stored or cached. In cases
-      where location data is used as part of the submission of a new marker,
-      this data <b class="font-bold">will be stored</b>, though it is not
-      associated with any device or user information.
-    </p>
-    <br />
-    <p>
-      LAHM does store user-entered data, which is subject to a review and
-      moderation process. User entered data includes the titles, descriptions,
-      images and coordinates of signs submitted through the app. This
-      information is submitted with complete anonymity - no device or user
-      information is stored alongside this user-entered content.
-    </p>
-    <br />
-    <p>
-      If you believe LAHM to be in violation of the above policies, or if you
-      have other questions or concerns about this policy, you may contact
-      <standard-link @href="mailto:dev@lahistoricalmarkers.com"
-        >dev@lahistoricalmarkers.com</standard-link
-      >
-    </p>
-  </page-body>
-  <page-footer></page-footer>
+<standard-page webc:nokeep @title="Privacy Policy — LA Historical Markers">
+  <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <div class="rounded-3xl border border-rule bg-parchment p-7 shadow-plaque sm:p-11">
+      <div class="field-kicker text-brass">LA Historical Markers</div>
+      <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-bronze-deep sm:text-4xl">
+        Privacy Policy
+      </h1>
+      <p class="mt-2 text-sm text-ink-muted">Last updated: December 2026</p>
+
+      <div class="plaque-rule my-7"></div>
+
+      <div class="space-y-6 text-base leading-relaxed text-ink">
+        <p>
+          LA Historical Markers (referred to below as <strong>LAHM</strong>) is built to be
+          privacy-first. We do not include third-party advertising SDKs, behavioral tracking, or
+          analytics profiles, and we only request device permissions that are strictly necessary for
+          the feature you choose to use.
+        </p>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">Location Data</h2>
+          <p class="mt-2 text-ink-muted">
+            Location access is used solely for discovering nearby historical markers, calculating
+            distances, and helping you pinpoint the location of a marker you choose to submit. When
+            used for map browsing, search, or distance calculations, your location is
+            <strong class="text-ink">never stored, logged, or associated with your device</strong>.
+            If you submit a new marker, only the marker's coordinates (which you can adjust manually
+            on the map) are stored as part of the public dataset.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">
+            Community Submissions &amp; Photos
+          </h2>
+          <p class="mt-2 text-ink-muted">
+            User-submitted marker details — including titles, inscriptions, photographs, and
+            coordinates — are stored for moderator review and, once approved, published as part of
+            the public Louisiana Historical Markers dataset. Marker submissions are completely
+            anonymous: no account, name, or device identifier is attached to public submissions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">
+            Saved Markers &amp; Offline Storage
+          </h2>
+          <p class="mt-2 text-ink-muted">
+            Bookmarks in <em>My Markers</em> and your app preferences are stored locally on your
+            device so they remain available offline. They are not synced to or tracked by our
+            servers.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">
+            Feedback, Reports &amp; Moderator Accounts
+          </h2>
+          <p class="mt-2 text-ink-muted">
+            If you submit in-app feedback, providing an email address is completely optional and
+            used only if you ask for a follow-up reply. Regular app users never need an account.
+            Volunteer moderators and administrators invited to review submissions sign in using
+            passkeys (WebAuthn), for which we store only the moderator's email address, display
+            name, and public passkey credential needed to authenticate moderation actions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">Contact</h2>
+          <p class="mt-2 text-ink-muted">
+            If you have questions or concerns about this policy, or would like a submission or
+            optional feedback message removed, please contact
+            <standard-link @href="mailto:dev@lahistoricalmarkers.com"
+              >dev@lahistoricalmarkers.com</standard-link
+            >
+            or open a discussion on
+            <standard-link
+              @href="https://github.com/awebre/la-historical-markers/discussions"
+              @target="_blank"
+              >GitHub</standard-link
+            >.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 </standard-page>

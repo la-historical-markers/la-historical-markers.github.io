@@ -1,10 +1,22 @@
-const EleventyFetch = require("@11ty/eleventy-fetch");
 require("dotenv").config();
 
 module.exports = async function () {
-  console.log(process.env.API_URL);
-  const url = process.env.API_URL + "api/markers/count";
+  const apiBase = (process.env.API_URL || "https://api.lahistoricalmarkers.com/").replace(/\/?$/, "/");
+  const url = `${apiBase}api/markers/count`;
 
-  /* This returns a promise */
-  return EleventyFetch(url, { duration: "1s" });
+  try {
+    const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+    const text = (await response.text()).trim();
+    const parsed = Number.parseInt(text, 10);
+    if (!Number.isNaN(parsed) && parsed > 0) {
+      return parsed.toLocaleString("en-US");
+    }
+  } catch (err) {
+    console.warn(`markerCount fetch failed (${url}): ${err.message}; using fallback.`);
+  }
+
+  return "436";
 };

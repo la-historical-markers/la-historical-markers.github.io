@@ -1,3 +1,8 @@
-<a :href="href" :target="target" class="text-brown hover:underline"
-  ><slot></slot
-></a>
+<a
+  :href="href"
+  :target="target"
+  rel="noopener noreferrer"
+  class="font-medium text-bronze underline decoration-brass/80 underline-offset-4 transition-colors hover:text-bronze-dark hover:decoration-bronze"
+>
+  <slot></slot>
+</a>

@@ -1,3 +1,47 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F0E7DA;
+    color: #231911;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #F0E7DA;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200, 155, 84, 0.18), transparent 65%),
+      radial-gradient(ellipse 60% 40% at 90% 100%, rgba(30, 107, 58, 0.08), transparent 60%);
+    min-height: 100vh;
+  }
+}
+
+.field-kicker {
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.plaque-rule {
+  background: linear-gradient(90deg, transparent, rgba(200, 155, 84, 0.65), transparent);
+  height: 1px;
+}
+
+.phone-frame {
+  border-radius: 2.35rem;
+  padding: 0.55rem;
+  background: linear-gradient(155deg, #3B2818 0%, #1B120B 100%);
+  box-shadow:
+    0 28px 55px -16px rgba(35, 25, 17, 0.45),
+    0 0 0 1px rgba(212, 170, 99, 0.28) inset;
+}
+
+.phone-screen {
+  border-radius: 1.9rem;
+  overflow: hidden;
+  background: #FAF6F0;
+}
