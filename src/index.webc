@@ -1,25 +1,16 @@
 <standard-page webc:nokeep @title="LA Historical Markers — Louisiana Field Guide">
   <!-- Hero -->
   <section class="relative overflow-hidden">
-    <div class="mx-auto max-w-6xl px-4 pb-12 pt-12 sm:px-6 sm:pt-16 lg:px-8 lg:pt-20">
+    <div class="mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6 sm:pt-16 lg:px-8 lg:pt-20">
       <div class="mx-auto max-w-3xl text-center">
-        <div
-          class="mb-5 inline-flex items-center gap-2 rounded-full border border-brass/50 bg-parchment/90 px-3.5 py-1.5 shadow-sm sm:px-4"
-        >
-          <span class="h-2 w-2 shrink-0 rounded-full bg-cypress"></span>
-          <span class="field-kicker whitespace-nowrap text-[10px] tracking-[0.11em] text-bronze sm:text-[11px] sm:tracking-[0.16em]">
-            Louisiana Field Guide · Community Archive
-          </span>
-        </div>
-
-        <h1 class="font-serif text-4xl font-bold tracking-tight text-bronze-deep sm:text-5xl lg:text-[3.4rem] lg:leading-[1.1]">
+        <h1 class="font-serif text-[2.25rem] font-bold leading-[1.12] tracking-tight text-bronze-deep sm:text-5xl lg:text-[3.4rem] lg:leading-[1.1]">
           Discover Louisiana's living roadside history.
         </h1>
 
         <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
-          Explore official bronze Louisiana historical markers and local heritage plaques across the
-          state. Save favorites for offline road trips, get one-tap directions, and help document
-          missing signs for the public dataset.
+          Explore official Louisiana historical markers and local heritage plaques across the state.
+          Save favorites for offline road trips, get one-tap directions, and help document missing
+          signs for others to explore.
         </p>
 
         <!-- Primary Store CTAs -->
@@ -61,23 +52,23 @@
 
         <!-- Quick Facts Strip -->
         <div
-          class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-ink-muted sm:text-sm"
+          class="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-xs font-medium text-ink-muted sm:gap-x-6 sm:text-sm"
         >
           <span class="inline-flex items-center gap-1.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-brass"></span>
-            <strong class="font-semibold text-bronze-dark" @html="markerCount">436</strong>
+            <span class="h-2 w-2 shrink-0 rounded-full bg-cypress"></span>
+            <strong class="font-semibold text-bronze-dark" data-marker-count @html="markerCount">479</strong>
             approved markers
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-cypress"></span>
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>
             Free &amp; zero ads
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-brass"></span>
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>
             Offline field guide
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-cypress"></span>
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>
             100% open source
           </span>
         </div>
@@ -249,10 +240,10 @@
   <!-- Heritage Plaque Story Section -->
   <section id="about" class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
     <div
-      class="relative overflow-hidden rounded-3xl bg-bronze-dark p-8 text-parchment shadow-plaque ring-2 ring-brass/60 ring-offset-4 ring-offset-linen sm:p-12"
+      class="relative overflow-hidden rounded-3xl bg-bronze-dark p-6 text-parchment shadow-plaque ring-2 ring-brass/60 ring-offset-2 ring-offset-linen sm:p-12 sm:ring-offset-4"
     >
       <div
-        class="pointer-events-none absolute inset-3 rounded-2xl border border-brass/35"
+        class="pointer-events-none absolute inset-2.5 rounded-2xl border border-brass/35 sm:inset-3"
         aria-hidden="true"
       ></div>
 

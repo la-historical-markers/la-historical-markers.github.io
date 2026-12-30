@@ -27,5 +27,26 @@
       <slot></slot>
     </main>
     <page-footer></page-footer>
+    <script webc:keep>
+      window.addEventListener("load", function () {
+        var els = document.querySelectorAll("[data-marker-count]");
+        if (!els.length) return;
+        fetch("https://api.lahistoricalmarkers.com/api/markers/count")
+          .then(function (r) {
+            return r.ok ? r.text() : null;
+          })
+          .then(function (text) {
+            if (!text) return;
+            var n = parseInt(text.trim(), 10);
+            if (!isNaN(n) && n > 0) {
+              var formatted = n.toLocaleString("en-US");
+              for (var i = 0; i < els.length; i++) {
+                els[i].textContent = formatted;
+              }
+            }
+          })
+          .catch(function () {});
+      });
+    </script>
   </body>
 </html>

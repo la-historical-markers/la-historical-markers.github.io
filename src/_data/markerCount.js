@@ -5,7 +5,7 @@ module.exports = async function () {
   const url = `${apiBase}api/markers/count`;
 
   try {
-    const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    const response = await fetch(url, { signal: AbortSignal.timeout(35000) });
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
@@ -18,5 +18,5 @@ module.exports = async function () {
     console.warn(`markerCount fetch failed (${url}): ${err.message}; using fallback.`);
   }
 
-  return "436";
+  return "479";
 };

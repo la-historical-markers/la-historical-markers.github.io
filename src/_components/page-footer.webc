@@ -1,36 +1,28 @@
 <footer class="mt-20 border-t border-rule bg-parchment/80">
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
     <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
-      <div class="flex items-center gap-3">
+      <a href="/" class="group flex items-center gap-3">
         <img
           alt="LA Historical Markers icon"
           src="/img/icon.png"
-          class="h-9 w-9 rounded-[9px] ring-1 ring-brass/40"
+          class="h-9 w-9 shrink-0 rounded-[9px] shadow-sm ring-1 ring-brass/40 transition-transform duration-200 group-hover:scale-105"
         />
-        <div>
-          <p class="font-serif text-sm font-bold text-bronze-dark">LA Historical Markers</p>
-          <p class="text-xs text-ink-muted">
-            An open-source community field guide to Louisiana history.
-          </p>
+        <div class="leading-tight">
+          <div class="font-serif text-base font-bold tracking-tight text-bronze-dark">
+            LA Historical Markers
+          </div>
+          <div class="field-kicker text-[10px] text-brass">Louisiana Field Guide</div>
         </div>
-      </div>
+      </a>
 
-      <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-ink-muted">
-        <a
-          href="https://apps.apple.com/us/app/la-historical-markers/id1560753200"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="transition-colors hover:text-bronze-dark"
-        >
-          App Store
-        </a>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm font-medium text-ink-muted">
         <a
           href="https://github.com/awebre/la-historical-markers"
           target="_blank"
           rel="noopener noreferrer"
           class="transition-colors hover:text-bronze-dark"
         >
-          Source Code
+          GitHub
         </a>
         <a
           href="https://github.com/awebre/la-historical-markers/discussions"
