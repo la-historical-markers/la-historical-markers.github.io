@@ -90,6 +90,42 @@
           </p>
         </div>
 
+        <section id="account-deletion" class="scroll-mt-24">
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">Account Deletion</h2>
+          <p class="mt-2 text-ink-muted">
+            <strong class="text-ink">In the app</strong>, open
+            <strong class="text-ink">Settings → Delete Account</strong> while signed in to
+            permanently delete your account immediately.
+          </p>
+          <p class="mt-2 text-ink-muted">
+            <strong class="text-ink">On the web</strong>, you can delete your account even if
+            you’ve uninstalled the app. Visit the
+            <standard-link @href="https://api.lahistoricalmarkers.com/delete-account"
+              >account deletion page</standard-link
+            >
+            and verify your passkey to permanently delete your account immediately.
+          </p>
+          <p class="mt-2 text-ink-muted">
+            <strong class="text-ink">What we delete immediately</strong> includes your account
+            record, passkey credentials, optional display name, moderator email address (if
+            applicable), registered push notification tokens, active sessions, and private
+            submission tracking and review notices in <em>Authored</em>.
+          </p>
+          <p class="mt-2 text-ink-muted">
+            <strong class="text-ink">Approved markers and photos</strong> you contributed remain
+            in the public Louisiana Historical Markers archive. We anonymize them by permanently
+            removing the link to your account. When you delete your account, you can also
+            <strong class="text-ink">delete your pending submissions</strong> or leave them in
+            the review queue anonymously.
+          </p>
+          <p class="mt-2 text-ink-muted">
+            <strong class="text-ink">If you lose your passkey</strong>, we cannot verify that
+            you own the account or delete it for you. Anonymous accounts store no email address,
+            password, or personal profile, so we require your passkey to confirm ownership
+            before deleting your account.
+          </p>
+        </section>
+
         <div>
           <h2 class="font-serif text-xl font-bold text-bronze-dark">Contact</h2>
           <p class="mt-2 text-ink-muted">
