@@ -36,19 +36,25 @@
           <p class="mt-2 text-ink-muted">
             User-submitted marker details — including titles, inscriptions, photographs, and
             coordinates — are stored for moderator review and, once approved, published as part of
-            the public Louisiana Historical Markers dataset. Marker submissions are completely
-            anonymous: no account, name, or device identifier is attached to public submissions.
+            the public Louisiana Historical Markers dataset. You can submit markers without an
+            account, and public marker listings never include personal or device identifiers. Any
+            photo text recognition or title/description pre-fill runs entirely on your device.
           </p>
         </div>
 
         <div>
           <h2 class="font-serif text-xl font-bold text-bronze-dark">
-            Saved Markers &amp; Offline Storage
+            Saved Markers &amp; Optional Anonymous Accounts
           </h2>
           <p class="mt-2 text-ink-muted">
-            Bookmarks in <em>My Markers</em> and your app preferences are stored locally on your
-            device so they remain available offline. They are not synced to or tracked by our
-            servers.
+            Bookmarks in <em>My Markers</em> (such as <em>Visited</em> and <em>For Later</em>) and
+            app preferences are stored locally on your device so they stay available offline and are
+            not synced to our servers. If you choose to create an optional
+            <strong class="text-ink">anonymous passkey account</strong> (WebAuthn) to keep track of
+            markers you have submitted across devices, we store only a random account identifier and
+            your public passkey credential — no name, email address, or personal profile is
+            collected. When signed in, markers you submit are linked to that anonymous account so
+            they appear in your <em>Authored</em> list; this link is never shown publicly.
           </p>
         </div>
 
@@ -58,10 +64,25 @@
           </h2>
           <p class="mt-2 text-ink-muted">
             If you submit in-app feedback, providing an email address is completely optional and
-            used only if you ask for a follow-up reply. Regular app users never need an account.
-            Volunteer moderators and administrators invited to review submissions sign in using
-            passkeys (WebAuthn), for which we store only the moderator's email address, display
-            name, and public passkey credential needed to authenticate moderation actions.
+            used only if you ask for a follow-up reply. Volunteer moderators and administrators
+            invited to review submissions sign in using passkeys (WebAuthn), for which we store only
+            the moderator's email address, display name, and public passkey credential needed to
+            authenticate moderation actions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-serif text-xl font-bold text-bronze-dark">
+            Push Notifications (Opt-In for Moderators)
+          </h2>
+          <p class="mt-2 text-ink-muted">
+            Push notifications are disabled by default, and Firebase analytics, advertising ID
+            collection, and automatic token initialization are turned off across both iOS and
+            Android. Only signed-in volunteer moderators who explicitly opt in to moderation alerts
+            in Settings register a device push token (delivered via Apple Push Notification service
+            and Firebase Cloud Messaging) so they can be notified of new submissions, reports, or
+            feedback. Turning off alerts or signing out deletes the token from both our servers and
+            the push service.
           </p>
         </div>
 
